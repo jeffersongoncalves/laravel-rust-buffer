@@ -2,6 +2,10 @@
 
 # Laravel Rust Buffer
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-buffer?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-buffer/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-buffer/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-buffer/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-buffer?style=flat-square)](LICENSE.md)
+
 [Buffer](https://buffer.com/) API client for [Laravel for Rust](https://laravel.com/rust): user, profiles and posting schedules, pending and sent updates, and creating, editing, sharing, deleting and shuffling posts.
 
 Rust port of [jeffersongoncalves/laravel-buffer](https://github.com/jeffersongoncalves/laravel-buffer). The PHP package throws on a failed call; here it's an `Err`.
