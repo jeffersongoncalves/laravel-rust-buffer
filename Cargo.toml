@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-buffer"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Buffer API client for Laravel for Rust: user, profiles and schedules, pending and sent updates, create, edit, share, delete and shuffle posts"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-buffer"
+keywords = ["laravel", "buffer", "social-media", "scheduling", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
