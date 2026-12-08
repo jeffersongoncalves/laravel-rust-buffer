@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-buffer](https://github.com/jeffersongon
 
 ```toml
 [dependencies]
-laravel-rust-buffer = { git = "https://github.com/jeffersongoncalves/laravel-rust-buffer" }
+laravel-rust-buffer = "0.1"
 ```
 
 ```rust
