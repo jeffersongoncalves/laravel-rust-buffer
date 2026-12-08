@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-buffer"
+name = "jeffersongoncalves-laravel-rust-buffer"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Buffer API client for Laravel for Rust: user, profiles and schedu
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-buffer"
 keywords = ["laravel", "buffer", "social-media", "scheduling", "api-client"]
+
+[lib]
+name = "laravel_rust_buffer"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
